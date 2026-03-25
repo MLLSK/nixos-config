@@ -4,7 +4,7 @@
   ...
 }: {
   system = "x86_64-linux";
-  user = "derrick";
+  user = "mllsk";
   hostip = "172.16.125.144";
   remoteBuild = true;
   diskDevice = "/dev/sda";
@@ -24,7 +24,7 @@
   pkgsChannel = "stable";
   deployment = {
     targetHost = "172.16.125.144";
-    targetUser = "derrick";
+    targetUser = "mllsk";
     targetPort = 22;
     buildOnTarget = true;
   };

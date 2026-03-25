@@ -1,5 +1,5 @@
 {
-  description = "Derrick Nix Config";
+  description = "Mllsk Nix Config";
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixpkgs-unstable";
     nixpkgs-stable.url = "github:NixOS/nixpkgs/nixos-25.11";
@@ -91,7 +91,7 @@
           remoteBuild = spec.remoteBuild or true;
           # magicRollback = false;
           confirmTimeout = 120;
-          sshUser = spec.user or "derrick";
+          sshUser = spec.user or "mllsk";
           sudo = "/run/wrappers/bin/sudo -u";
           profiles.system = {
             user = "root";
@@ -107,11 +107,11 @@
         value = {
           sudo = "/run/wrappers/bin/sudo -u";
           confirmTimeout = 120;
-          sshUser = spec.user or "derrick";
+          sshUser = spec.user or "mllsk";
           hostname = spec.hostip or name;
           remoteBuild = spec.remoteBuild or true;
           profiles.home-manager = {
-            user = spec.user or "derrick";
+            user = spec.user or "mllsk";
             path = deploy-lib.activate.home-manager baseOutputs.homeConfigurations.${name};
           };
         };

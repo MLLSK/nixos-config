@@ -4,8 +4,8 @@
     settings = {
       credential.helper = "libsecret";
       user = {
-        email = "dlin12457@gmail.com";
-        name = "derrick921213";
+        email = "yyes911987@gmail.com";
+        name = "mllsk";
       };
       init = {
         defaultBranch = "main";

@@ -1,8 +1,8 @@
 {...}: let
 in {
   imports = [../core.nix];
-  home.username = "derrick";
-  home.homeDirectory = "/Users/derrick";
+  home.username = "mllsk";
+  home.homeDirectory = "/Users/mllsk";
   home.activation.fixNixProfile = lib.hm.dag.entryAfter ["writeBoundary"] ''
     target="/etc/profiles/per-user/${config.home.username}"
     link="$HOME/.nix-profile"

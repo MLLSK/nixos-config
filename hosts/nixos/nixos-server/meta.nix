@@ -1,6 +1,6 @@
 {self, ...}: {
   system = "aarch64-linux";
-  user = "derrick";
+  user = "mllsk";
   hostip = "172.16.125.139";
   remoteBuild = true;
   extraModules = [(import (self + "/modules/filewall/firewall.nix"))];
@@ -8,7 +8,7 @@
   pkgsChannel = "stable";
   deployment = {
     targetHost = "172.16.125.139";
-    targetUser = "derrick";
+    targetUser = "mllsk";
     targetPort = 22;
     buildOnTarget = true;
   };

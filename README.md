@@ -1,4 +1,4 @@
-# Derrick Nix-Config
+# Mllsk Nix-Config
 目前配置只有Mac
 
 ### Mac抓取哪些設定改哪些plist
@@ -14,7 +14,7 @@ sudo fs_usage -w | grep plist
   # 目標機器的 CPU 架構，常見值有 "x86_64-linux", "aarch64-linux" (ARM)
   system = "aarch64-linux";
   # 該機器上的主要管理使用者名稱
-  user = "derrick";
+  user = "mllsk";
   # NixOS 相容性版本。重要：除非進行數據遷移，否則應維持安裝時的版本
   stateVersion = "25.11";
 
@@ -25,7 +25,7 @@ sudo fs_usage -w | grep plist
     targetHost = "172.16.125.137";
     
     # 遠端 SSH 登入帳號
-    targetUser = "derrick";
+    targetUser = "mllsk";
     
     # SSH 連接埠，預設為 22
     targetPort = 22;

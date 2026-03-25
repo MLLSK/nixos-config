@@ -48,7 +48,7 @@
     wheelNeedsPassword = true;
     extraRules = [
       {
-        users = ["derrick"];
+        users = ["mllsk"];
         host = "ALL";
         runAs = "ALL:ALL";
         commands = [

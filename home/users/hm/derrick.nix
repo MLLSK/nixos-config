@@ -1,7 +1,7 @@
 {...}: let
 in {
   imports = [../core.nix];
-  home.username = "derrick";
-  home.homeDirectory = "/home/derrick";
+  home.username = "mllsk";
+  home.homeDirectory = "/home/mllsk";
   programs.home-manager.enable = true;
 }
